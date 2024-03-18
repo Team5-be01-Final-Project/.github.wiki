@@ -16,7 +16,10 @@
 <img src="https://github.com/Team5-be01-Final-Project/Main/assets/150888333/8147a8de-9d3a-434f-bc95-6080ca72240f" width="600">
 
 #### Main 브랜치
-- 배포가능한 상태의 코드가 있는 브랜치
+- 릴리즈가 끝난 최종 상태의 브랜치
+
+#### Release 브랜치 ( 2024-03-18 추가 )
+- Develop에서 Feature의 코드를 합치고 에러가 없을 시 배포 후 QA를 위한 브랜치
 
 #### Develop 브랜치
 - 다음 배포(릴리즈)를 대비하여 개발한 코드를 모아두는 브랜치
