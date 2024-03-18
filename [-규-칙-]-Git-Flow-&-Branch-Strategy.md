@@ -55,5 +55,6 @@
 커밋 당시 날짜, 시간, 수정 파트 wbs 넘버, 담당자 이니셜 
 
 ```bash
-$ git commit -m "03-18 PM 05:24 3.4 LSH
+$ git commit -m "03-18 PM 05:24 3.4 LSH"
+
 ``` 
