@@ -11,3 +11,5 @@
 - [화면 설계서](https://www.figma.com/file/e9mvmPw3RGB0uwmiNnBKkA/team-5?type=design&node-id=1669-162202&mode=design&t=lHGQ69P1C0D3mgvL-0)
 
 - [요구사항 명세서](https://docs.google.com/spreadsheets/d/1J2U85n551DVw0u8gfLVOmUrs_YKJVc1D/edit#gid=1365314706)
+
+- [ERD](https://www.erdcloud.com/d/P3BKDZNHwRAEARJSM)
