@@ -1,19 +1,6 @@
 # Git Flow
-<img src="https://github.com/Team5-be01-Final-Project/Main/assets/150888333/870fe34b-4c32-4bc2-9d9a-69a07fd787c1" width="400">
-
-0.x.x : 정식 배포 버전
-0.0.x : 기능 추가 버전
-0.0.0 : 에러 및 간단한 수정 사항
-
-릴리즈 : Change.log 관리
-
-```
-버전명
-- [ ] 기능1
-- [ ] 기능2
-```
-
 <img src="https://github.com/Team5-be01-Final-Project/Main/assets/150888333/8147a8de-9d3a-434f-bc95-6080ca72240f" width="600">
+<img src="https://github.com/Team5-be01-Final-Project/Main/assets/150888333/870fe34b-4c32-4bc2-9d9a-69a07fd787c1" width="400">
 
 #### Main 브랜치
 - 릴리즈가 끝난 최종 상태의 브랜치
@@ -28,6 +15,14 @@
 #### Feature 브랜치
 - 기능 단위 개발 브랜치
 - feature에서 개발 완료 후, develop 브랜치로 merge
+
+0.x.x : 정식 배포 버전
+
+0.0.x : 기능 추가 버전
+
+0.0.0 : 에러 및 간단한 수정 사항
+
+Change.log로 버전 기록
 
 ---
 # 브랜치 최종 규칙
