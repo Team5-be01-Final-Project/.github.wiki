@@ -25,7 +25,7 @@
 Change.log로 버전 기록
 
 ---
-# 브랜치 최종 규칙
+# 브랜치 규칙
 0.0.0 / WBS NUMBER / 담당자이니셜
 
 - 예시
@@ -36,19 +36,19 @@ Change.log로 버전 기록
 
 main 
 -->
-0.1.0/develop
+develop (0.1.0)
 ---->
 0.1.0/1.1/PMS 
 0.1.0/1.2/AWY
 0.1.0/1.3/LSH   0.1.1/1.3/LSH
 0.1.0/1.4/JSM
 -------->
-0.2.0/develop   0.2.1/develop (bug fix)  0.2.2/develop (error fix)
+develop  (0.2.0) (0.2.1) (0.2.2) ...
 -------->
 0.2.0/2.1/PMS/AWY  0.2.1/2.1/PMS/AWY
 0.2.0/2.2/LSH/JSM
 -------->
-0.3.0/develop
+develop (0.3.0) ...
 .
 .
 .
